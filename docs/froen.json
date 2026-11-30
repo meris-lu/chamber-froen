@@ -1369,34 +1369,6 @@
  ],
  "sitzungen": [
   {
-   "kommissioun": "Commission des Pétitions",
-   "titel": "- Commission des Pétitions",
-   "start": "20261130T083000",
-   "uert": "Visioconférence",
-   "link": "https://www.chd.lu/en/commission/765"
-  },
-  {
-   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région - Commission des Affaires intérieures",
-   "start": "20261130T100000",
-   "uert": "Maison Printz et Richard - Salle 1 et 2",
-   "link": "https://www.chd.lu/en/commission/742"
-  },
-  {
-   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "start": "20261214T083000",
-   "uert": "Maison Printz et Richard - Salle 4 et 5",
-   "link": "https://www.chd.lu/en/commission/742"
-  },
-  {
-   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "start": "20261214T110000",
-   "uert": "Maison Printz et Richard - Salle 4 et 5",
-   "link": "https://www.chd.lu/en/commission/742"
-  },
-  {
    "kommissioun": "Commission de la Mobilité et des Travaux publics",
    "titel": "- Commission de la Mobilité et des Travaux publics",
    "start": "20270107T103000",
@@ -1411,16 +1383,44 @@
    "link": "https://www.chd.lu/en/commission/751"
   },
   {
-   "kommissioun": "Commission des Pétitions",
-   "titel": "- Commission des Pétitions - Commission de la Mobilité et des Travaux publics",
-   "start": "20270114T100000",
-   "uert": "Salle plénière à l'Hôtel de la Chambre",
-   "link": "https://www.chd.lu/en/commission/765"
-  },
-  {
    "kommissioun": "Commission du Logement et de l'Aménagement du territoire",
    "titel": "- Commission du Logement et de l'Aménagement du territoire",
    "start": "20270128T140000",
+   "uert": "Maison Printz et Richard - Salle 1 et 2",
+   "link": "https://www.chd.lu/en/commission/750"
+  },
+  {
+   "kommissioun": "Commission de la Mobilité et des Travaux publics",
+   "titel": "- Commission du Logement et de l'Aménagement du territoire - Commission de la Mobilité et des Travaux publics",
+   "start": "20270204T140000",
+   "uert": "Maison Printz et Richard - Salle 1 et 2",
+   "link": "https://www.chd.lu/en/commission/751"
+  },
+  {
+   "kommissioun": "Commission du Logement et de l'Aménagement du territoire",
+   "titel": "- Commission du Logement et de l'Aménagement du territoire - Commission de la Mobilité et des Travaux publics",
+   "start": "20270204T140000",
+   "uert": "Maison Printz et Richard - Salle 1 et 2",
+   "link": "https://www.chd.lu/en/commission/750"
+  },
+  {
+   "kommissioun": "Commission de l'Environnement, du Climat et de la Biodiversité",
+   "titel": "- Commission de l'Exécution budgétaire - Commission du Travail - Commission de l'Agriculture, de l'Alimentation et de la Viticulture - Commission de l'Environnement, du Climat et de la Biodiversité - Commission de la Santé et de la Sécurité sociale",
+   "start": "20270215T140000",
+   "uert": "Salle plénière à l'Hôtel de la Chambre",
+   "link": "https://www.chd.lu/en/commission/755"
+  },
+  {
+   "kommissioun": "Commission de l'Environnement, du Climat et de la Biodiversité",
+   "titel": "- Commission du Logement et de l'Aménagement du territoire - Commission de l'Environnement, du Climat et de la Biodiversité - Commission des Affaires intérieures",
+   "start": "20270218T140000",
+   "uert": "Maison Printz et Richard - Salle 1 et 2",
+   "link": "https://www.chd.lu/en/commission/755"
+  },
+  {
+   "kommissioun": "Commission du Logement et de l'Aménagement du territoire",
+   "titel": "- Commission du Logement et de l'Aménagement du territoire - Commission de l'Environnement, du Climat et de la Biodiversité - Commission des Affaires intérieures",
+   "start": "20270218T140000",
    "uert": "Maison Printz et Richard - Salle 1 et 2",
    "link": "https://www.chd.lu/en/commission/750"
   }
