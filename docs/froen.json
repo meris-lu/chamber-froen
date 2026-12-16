@@ -1369,20 +1369,6 @@
  ],
  "sitzungen": [
   {
-   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "start": "20261214T083000",
-   "uert": "Maison Printz et Richard - Salle 4 et 5",
-   "link": "https://www.chd.lu/en/commission/742"
-  },
-  {
-   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "start": "20261214T110000",
-   "uert": "Maison Printz et Richard - Salle 4 et 5",
-   "link": "https://www.chd.lu/en/commission/742"
-  },
-  {
    "kommissioun": "Commission des Pétitions",
    "titel": "- Commission des Pétitions",
    "start": "20270106T090000",
@@ -1423,6 +1409,20 @@
    "start": "20270114T100000",
    "uert": "Salle plénière à l'Hôtel de la Chambre",
    "link": "https://www.chd.lu/en/commission/751"
+  },
+  {
+   "kommissioun": "Commission des Pétitions",
+   "titel": "- Commission des Pétitions - Commission de la Mobilité et des Travaux publics",
+   "start": "20270114T100000",
+   "uert": "Salle plénière à l'Hôtel de la Chambre",
+   "link": "https://www.chd.lu/en/commission/765"
+  },
+  {
+   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
+   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
+   "start": "20270118T083000",
+   "uert": "Maison Printz et Richard - Salle 4 et 5",
+   "link": "https://www.chd.lu/en/commission/742"
   }
  ],
  "abstimmungen": [
