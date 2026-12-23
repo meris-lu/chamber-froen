@@ -1376,11 +1376,25 @@
    "link": "https://www.chd.lu/en/commission/754"
   },
   {
+   "kommissioun": "Commission des Pétitions",
+   "titel": "- Commission des Pétitions",
+   "start": "20270106T090000",
+   "uert": "Maison Printz et Richard - Salle 1 et 2",
+   "link": "https://www.chd.lu/en/commission/765"
+  },
+  {
    "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
    "titel": "- Commission de la Défense - Délégation luxembourgeoise auprès de l'Assemblée parlementaire de l'OTAN - Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
    "start": "20270106T153000",
    "uert": "Maison Printz et Richard - Salle 1 et 2",
    "link": "https://www.chd.lu/en/commission/742"
+  },
+  {
+   "kommissioun": "Commission de la Mobilité et des Travaux publics",
+   "titel": "- Commission de la Mobilité et des Travaux publics",
+   "start": "20270107T103000",
+   "uert": "Maison Printz et Richard - Salle 4 et 5",
+   "link": "https://www.chd.lu/en/commission/751"
   },
   {
    "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
@@ -1390,39 +1404,25 @@
    "link": "https://www.chd.lu/en/commission/742"
   },
   {
+   "kommissioun": "Commission des Pétitions",
+   "titel": "- Commission des Pétitions",
+   "start": "20270113T090000",
+   "uert": "Maison Printz et Richard - Salle 1 et 2",
+   "link": "https://www.chd.lu/en/commission/765"
+  },
+  {
    "kommissioun": "Commission de l'Environnement, du Climat et de la Biodiversité",
    "titel": "- Commission de l'Environnement, du Climat et de la Biodiversité",
    "start": "20270113T113000",
    "uert": "Maison Printz et Richard - Salle 1 et 2",
-   "link": "https://www.chd.lu/en/direct"
+   "link": "https://www.chd.lu/en/commission/755"
   },
   {
-   "kommissioun": "Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "titel": "- Commission des Affaires étrangères et européennes, de la Coopération, du Commerce extérieur et à la Grande Région",
-   "start": "20270118T083000",
-   "uert": "Maison Printz et Richard - Salle 4 et 5",
-   "link": "https://www.chd.lu/en/commission/742"
-  },
-  {
-   "kommissioun": "Commission du Logement et de l'Aménagement du territoire",
-   "titel": "- Commission du Logement et de l'Aménagement du territoire",
-   "start": "20270128T140000",
-   "uert": "Maison Printz et Richard - Salle 1 et 2",
-   "link": "https://www.chd.lu/en/commission/750"
-  },
-  {
-   "kommissioun": "Commission de l'Environnement, du Climat et de la Biodiversité",
-   "titel": "- Commission de l'Environnement, du Climat et de la Biodiversité",
-   "start": "20270203T113000",
-   "uert": "Maison Printz et Richard - Salle 1 et 2",
-   "link": "https://www.chd.lu/en/direct"
-  },
-  {
-   "kommissioun": "Commission du Logement et de l'Aménagement du territoire",
-   "titel": "- Commission du Logement et de l'Aménagement du territoire - Commission de la Mobilité et des Travaux publics",
-   "start": "20270204T140000",
-   "uert": "Maison Printz et Richard - Salle 1 et 2",
-   "link": "https://www.chd.lu/en/commission/750"
+   "kommissioun": "Commission de la Mobilité et des Travaux publics",
+   "titel": "- Commission des Pétitions - Commission de la Mobilité et des Travaux publics",
+   "start": "20270114T100000",
+   "uert": "Salle plénière à l'Hôtel de la Chambre",
+   "link": "https://www.chd.lu/en/commission/751"
   }
  ],
  "abstimmungen": [
